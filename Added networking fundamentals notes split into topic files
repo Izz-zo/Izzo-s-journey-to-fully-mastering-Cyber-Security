@@ -1,0 +1,116 @@
+notes/
+├── internet-and-networks.md
+├── private-vs-public-networks.md
+├── ip-addressing.md
+├── mac-addresses.md
+├── mac-spoofing-and-public-wifi.md
+├── ipv4-vs-ipv6.md
+├── ping-and-icmp.md
+└── learning-reflection.md
+
+
+# Internet and Networks – Fundamentals
+
+The internet did not start as what we know today. It began with early research projects such as ARPANET in the late 1960s, which was designed to allow computers to communicate reliably.
+
+In 1989, Tim Berners-Lee introduced the World Wide Web, which made the internet accessible to everyday users by allowing information to be stored and shared through web pages.
+
+The internet itself is not a single network. It is a collection of many smaller networks connected together, allowing devices across the world to communicate.
+
+
+# Private Networks vs Public Networks
+
+A private network is a network used internally, such as a home Wi-Fi network or an organization’s internal network. Devices on a private network can communicate with each other but are not directly accessible from the internet.
+
+A public network refers to the internet itself. When a private network connects to the internet, it does so using a public connection.
+
+In a home setup:
+- Devices use private IP addresses
+- The router connects to the public internet
+- The router acts as a bridge between private and public networks
+
+
+
+# IP Addressing
+
+An IP address (Internet Protocol address) is a temporary identifier assigned to a device on a network.
+
+IP addresses:
+- Identify devices for a period of time
+- Can change over time
+- Are often assigned by an Internet Service Provider (ISP)
+
+Private IP addresses identify devices within a local network, while public IP addresses identify a network on the internet.
+
+Multiple private devices can share a single public IP address when accessing the internet through a router.
+
+
+# MAC Addresses
+
+A MAC address (Media Access Control address) is a permanent hardware identifier assigned to a network interface at the factory.
+
+Key points:
+- MAC addresses are 12 hexadecimal characters
+- The first part identifies the manufacturer
+- The second part uniquely identifies the device
+
+MAC addresses act like fingerprints for network hardware and do not normally change.
+
+
+
+# MAC Spoofing and Public Wi-Fi
+
+MAC address spoofing occurs when a device pretends to use another device’s MAC address.
+
+This can cause security issues when networks rely on MAC addresses for trust.
+
+In places like hotels and cafes, MAC addresses may be used to:
+- Grant paid access
+- Control bandwidth per device
+
+If a device spoofs another MAC address, it may gain unauthorized access, especially if the original device is offline. This shows why MAC-based security alone is weak.
+
+
+
+# IPv4 vs IPv6
+
+IPv4 uses a 32-bit address space, allowing about 4.3 billion addresses. With the rapid growth of internet-connected devices, IPv4 addresses have become exhausted.
+
+IPv6 was introduced to solve this problem.
+
+IPv6:
+- Uses 128-bit addresses
+- Supports an extremely large number of devices
+- Appears more complex but is far more scalable
+
+IPv6 exists because IPv4 cannot support the modern internet alone.
+
+
+
+# Ping and ICMP
+
+Ping is one of the most fundamental networking tools.
+
+It uses ICMP (Internet Control Message Protocol) to:
+- Check if a device is reachable
+- Measure round-trip time
+- Detect packet loss
+
+A ping sends an ICMP echo request and waits for an echo reply. The time taken shows how fast data travels between devices.
+
+Ping is commonly used for basic network troubleshooting.
+
+
+
+# Learning Reflection
+
+Today marked a major step in my networking and cybersecurity journey. Many concepts that were confusing before are starting to make sense.
+
+I was extremely excited to dive deeper into LAN networking and hands-on labs. Unfortunately, I discovered that continuing on TryHackMe requires a subscription, which I cannot afford at the moment. That was discouraging.
+
+However, this is not the end.
+
+While I work on getting the funds to subscribe, I will continue learning through free platforms, courses, and fundamental practical labs. I will keep documenting everything I learn and improving my understanding.
+
+This journey matters to me because Knowledge is power and I’m committed to earning it.. 
+

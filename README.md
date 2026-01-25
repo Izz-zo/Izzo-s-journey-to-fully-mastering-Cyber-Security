@@ -33,7 +33,7 @@ Some of the tools and platforms I use or practice with include:
 - Command Line (Windows / Linux)
 - Ping and basic networking utilities
 - Git & GitHub
-- Free cybersecurity learning platforms
+- Cybersecurity learning platforms
 - Virtual machines and lab environments (where applicable)
 
 ---
